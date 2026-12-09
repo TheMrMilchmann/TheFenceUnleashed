@@ -45,17 +45,18 @@ typically the oldest supported version string should be chosen.
 
 ## Supported versions
 
-| Minecraft Version                                                     | State            |
-|-----------------------------------------------------------------------|------------------|
-| 26.3                                                                  | Mainline         |
-| [26.2](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/26.2) | Maintenance Mode |
-| [26.1](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/26.1) | Unsupported      |
-| [1.21](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/1.21) | Maintenance Mode |
-| [1.20](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/1.20) | Maintenance Mode |
-| [1.19](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/1.19) | Unsupported      |
-| [1.18](https://github.com/TheMrMilchmann/TheFenceUnleashed-1.18)      | Unsupported      |
-| [1.17](https://github.com/TheMrMilchmann/TheFenceUnleashed-1.17)      | Unsupported      |
-| [1.16](https://github.com/TheMrMilchmann/TheFenceUnleashed-1.16)      | Unsupported      |
+| Minecraft Version                                                             | State            |
+|-------------------------------------------------------------------------------|------------------|
+| 26.4                                                                          | Mainline         |
+| [26.3]([26.2](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/26.3)) | Maintenance Mode |
+| [26.2](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/26.2)         | Unsupported      |
+| [26.1](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/26.1)         | Unsupported      |
+| [1.21](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/1.21)         | Maintenance Mode |
+| [1.20](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/1.20)         | Maintenance Mode |
+| [1.19](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/1.19)         | Unsupported      |
+| [1.18](https://github.com/TheMrMilchmann/TheFenceUnleashed-1.18)              | Unsupported      |
+| [1.17](https://github.com/TheMrMilchmann/TheFenceUnleashed-1.17)              | Unsupported      |
+| [1.16](https://github.com/TheMrMilchmann/TheFenceUnleashed-1.16)              | Unsupported      |
 
 **This is the mainline branch** for the development of _The Fence Unleashed_
 which usually targets the most recent Minecraft version. The development for
