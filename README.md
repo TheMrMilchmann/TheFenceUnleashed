@@ -48,7 +48,7 @@ typically the oldest supported version string should be chosen.
 | Minecraft Version                                                             | State            |
 |-------------------------------------------------------------------------------|------------------|
 | 26.4                                                                          | Mainline         |
-| [26.3]([26.2](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/26.3)) | Maintenance Mode |
+| [26.3]([26.2](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/release/26.3)) | Maintenance Mode |
 | [26.2](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/26.2)         | Unsupported      |
 | [26.1](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/26.1)         | Unsupported      |
 | [1.21](https://github.com/TheMrMilchmann/TheFenceUnleashed/tree/1.21)         | Maintenance Mode |
